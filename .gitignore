@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Test photos and stripped output never belong in this repo
+stripped/
+*.jpg
+*.jpeg
+*.png
+*.webp
+!docs/*.png
